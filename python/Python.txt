@@ -1,0 +1,486 @@
+PYTHON:
+------------
+
+Python is the "Dynamic typed" Programing language. This will read "Data Type" from the sytax without defining.
+Shall Script is the "Static typed" Programing language. We will mention "Data Type" useing "var a" in the script.
+
+Data Type:
+------------
+In programming, a data type is a classification or categorization that specifies which type of value a variable can hold. 
+Data types are essential because they determine how data is stored in memory and what operations can be performed on that data. 
+Python, like many programming languages, supports several built-in data types. Here are some of the common data types in Python:
+
+Numeric Data Types:
+int: Represents integers (whole numbers). Example: x = 5
+float: Represents floating-point numbers (numbers with decimal points). Example: y = 3.14
+complex: Represents complex numbers. Example: z = 2 + 3j
+
+Sequence Types:
+str: Represents strings (sequences of characters). Example: text = "Hello, World"
+list: Represents lists (ordered, mutable sequences). Example: my_list = [1, 2, 3]
+tuple: Represents tuples (ordered, immutable sequences). Example: my_tuple = (1, 2, 3)
+
+Mapping Type:
+dict: Represents dictionaries (key-value pairs). Example: my_dict = {'name': 'John', 'age': 30}
+
+Set Types:
+set: Represents sets (unordered collections of unique elements). Example: my_set = {1, 2, 3}
+frozenset: Represents immutable sets. Example: my_frozenset = frozenset([1, 2, 3])
+
+Boolean Type:
+bool: Represents Boolean values (True or False). Example: is_valid = True
+
+Binary Types:
+bytes: Represents immutable sequences of bytes. Example: data = b'Hello'
+bytearray: Represents mutable sequences of bytes. Example: data = bytearray(b'Hello')
+
+None Type:
+
+NoneType: Represents the None object, which is used to indicate the absence of a value or a null value.
+
+Custom Data Types:
+You can also define your custom data types using classes and objects.
+
+
+Example for STRING: Trail.py
+-----------------------
+
+firstname = "kotipi"
+lastname = "sandeep"
+result = firstname+ " " + lastname
+print(result)
+
+sentance = "Myself K Sandeep Working As DevOps Engineer"
+length = len(sentance)
+print("length of Sentance is:",length)
+uppercase = sentance.upper()
+print("UpperCase:", uppercase)
+spilt0 = sentance.split()[0]
+split = sentance.split()
+print("split =",spilt0)
+print("split =",split)
+
+text = "   Some spaces around##   "
+stripped_text1 = text.lstrip()
+stripped_text2 = text.rstrip()
+stripped_text3 = text.strip()
+
+print("LStrip:", stripped_text1)
+print("RStrip:", stripped_text2)
+print("Strip :", stripped_text3)
+
+RESULT:python trail.py
+--------------------------
+kotipi sandeep
+length of Sentance is: 43
+UpperCase: MYSELF K SANDEEP WORKING AS DEVOPS ENGINEER
+split = Myself
+split = ['Myself', 'K', 'Sandeep', 'Working', 'As', 'DevOps', 'Engineer']
+LStrip: Some spaces around##
+RStrip:    Some spaces around##
+Strip : Some spaces around##
+
+
+
+INBUILT FUNCTION:
+-------------------
+In Python, inbuilt (built-in) functions are functions that are already available in Python — you can use them without importing any module.
+Here are the most commonly used Python inbuilt functions:
+
+print()
+len()
+type()
+input()
+int(), float(), str()
+max() and min()
+sum()
+sorted()
+range()
+abs()
+
+| Function      | Purpose                |
+| ------------- | ---------------------- |
+| `id()`        | Returns memory address |
+| `help()`      | Shows documentation    |
+| `dir()`       | Lists attributes       |
+| `round()`     | Rounds numbers         |
+| `pow()`       | Power calculation      |
+| `enumerate()` | Index + value          |
+| `zip()`       | Combine iterables      |
+| `map()`       | Apply function         |
+| `filter()`    | Filter values          |
+| `all()`       | True if all true       |
+| `any()`       | True if any true       |
+
+
+Example:
+--------------
+print("Hello, World")
+name = "Python"
+print(len(name))   # 6
+
+x = 10
+print(type(x))     # <class 'int'>
+
+name = input("Enter name: ")
+print(name)
+
+x = "10"
+print(int(x))
+print(float(x))
+print(str(100))
+
+numbers = [10, 20, 5]
+print(max(numbers))   # 20
+print(min(numbers))   # 5
+
+numbers1 = [1, 2, 3]
+print(sum(numbers1))   # 6
+
+numbers2 = [3, 1, 2]
+print(sorted(numbers2))
+
+for i in range(5):
+    print(i)
+
+print(abs(-10))   # 10
+
+numbers3 = [2, 4, 6, 8]
+
+print(len(numbers3))
+print(sum(numbers3))
+print(max(numbers3))
+print(type(numbers3))
+
+
+RESULT: python inbuilt.py
+-----------------------------
+Hello, World
+6
+<class 'int'>
+Enter name: sandeep
+sandeep
+10
+10.0
+100
+20
+5
+6
+[1, 2, 3]
+0
+1
+2
+3
+4
+10
+4
+20
+8
+<class 'list'>
+root@fgegovdbsrv:~/python#
+
+EXAMPLE FOR INT/FLOAT: int.py
+----------------------------
+
+# Integer variables
+num1 = 10
+num2 = 5
+# Integer Division
+result1 = num1 // num2
+print("Integer Division:", result1)
+
+# Modulus (Remainder)
+result2 = num1 % num2
+print("Modulus (Remainder):", result2)
+
+# Absolute Value
+result3 = abs(-7)
+print("Absolute Value:", result3)
+
+#FLoat Variable
+
+a = 1.5
+b = 2.5
+
+add = a + b
+result = print("a + b = ", add)
+
+RESULT: python int.py
+---------------------
+Integer Division: 2
+Modulus (Remainder): 0
+Absolute Value: 7
+a + b =  4.0
+
+
+REGULAR EXPRESSION:
+----------------------
+In Python, re is the Regular Expressions module.
+It is used for pattern-based string processing like searching, matching, extracting, validating, and modifying text.
+
+Think of re as a powerful text search & manipulation engine.
+
+Example: 
+---------
+
+import re
+
+text = "The quick brown fox"
+pattern = r"brown"
+
+search = re.search(pattern, text)
+if search:
+    print("Pattern found:", search.group())
+else:
+    print("Pattern not found")
+	
+match = re.match(pattern, text)
+if match:
+    print("Match found:", match.group())
+else:
+    print("No match")
+	
+text = "apple,banana,orange,grape"
+pattern = r","
+
+split_result = re.split(pattern, text)
+print("Split result:", split_result)
+
+RESULT: python reexample.py
+---------------------------
+Pattern found: The
+Match found: The
+Split result: ['apple', 'banana', 'orange', 'grape']
+
+
+
+KEYWORDS:
+---------
+In Python, keywords are reserved words that have a special meaning and cannot be used as variable, function, or class names.
+What are Python Keywords?
+#They define the syntax and structure of Python.
+#They are case-sensitive.
+#Their meaning cannot be changed.
+
+False    None    True
+and      as      assert
+async    await
+break    class   continue
+def      del
+elif     else    except
+finally  for     from
+global   if      import
+in       is
+lambda
+nonlocal not
+or       pass
+raise    return
+try      while   with
+yield
+
+
+VARIABLE:
+---------------
+In Python, a variable is a named storage location used to store data. 
+Variables are essential for programming as they allow us to work with data, manipulate it, and make our code more flexible and reusable.
+
+# Good variable naming
+user_name = "John"  # The value of variable which is in double qoutes "" are Sting.
+total_items = 42    # The value of the variable without doubel qoutes are int and flot,..etc.
+
+# Avoid using reserved words
+class = "Python"  # Not recommended
+
+# Use meaningful names
+a = 10  # Less clear
+num_of_students = 10  # More descriptive
+
+Types of Variables: 1) Global Variable 2) Local Variable
+-----------------------------------------------------------
+Global Variables: which we define out side the function and can be used by all functions in file.
+Local Variables: Which we define inside the function and can be called and used only inside the defined function.
+
+Example: Variable.py
+-------
+#Global Variables
+a = 10
+b = 5
+
+def addition():
+  c = 6 #local Variables
+  result = a + b + c
+  print("a =",a,"b =",b,"c =",c)
+  print("addition of a,b,c = ", result)
+def sub():
+  sub = a - b
+  print("subtraction of a,b =", sub)
+addition()
+sub()
+
+RESULT:python variables.py
+-----------------------
+a = 10 b = 5 c = 6
+addition of a,b,c =  21
+subtraction of a,b = 5
+
+
+
+FUNCTIONS:
+--------------
+In Python, a function is a block of reusable code that performs a specific task.
+Instead of writing the same code again and again, you write it once inside a function and call it whenever needed.
+
+This is well readable format and easy to debug.
+
+Example: caluclater.py
+------------
+a = 10
+b = 5
+c = 2
+
+def addition():
+    d = int(input("enter d value:" ))
+    add = a+b+c+d
+    print(add)
+def sub():
+    sub = a-b-c
+    print(sub)
+addition()
+sub()
+
+RESULT: python caluclater.py
+------------------------------
+enter d value: 2
+19
+3
+
+
+MODULES:
+------------
+A module is a Python script containing Python code. 
+It can define functions, classes, and variables that can be used in other Python scripts. Modules help organize and modularize your code, making it more maintainable.
+Module are group of functions. Which we can resue in them. One fuction in other fuction.
+
+Example: We have "caluclater.py" functions file.this is a module which we can reuse. Now lets use this file as module in other and get response.
+
+#cat advanc_cal.py
+
+
+import caluclater as advanc_cal
+advanc_cal
+
+RESULT: python advanc_cal.py
+-------------------------------
+enter d value:2
+19
+3
+
+Above will execute "caluclater.py" file in "advanc_cal.py"
+
+
+Function Best Practice:
+---------------------------
+We should use Function practice to write code that is "Input--->logic excecution ---> Return":
+
+Example: 
+---------
+def addition(num1, num2):
+   add = num1 + num2
+   return add
+def sub(num1, num2):
+   sub = num1 - num2
+   return sub
+print(addition(5, 10))
+print(sub(10, 5))
+
+RESULT: python module.py
+------------------------------
+15
+5
+
+
+PACKAGES:
+---------------
+Python packages are the collection of modules. where it has no.of python code files.
+This package and modules are store in PYPI (Python Package Index) It is the official repository where Python developers publish and share Python packages (libraries, frameworks, tools).
+This PYPI is just like Docker HUB. we can pull package from PYPI using command "pip install <package name>".
+
+What is PyPI used for?
+To host Python packages
+To download and install libraries using pip
+To share reusable Python code
+
+pip install package_name     # Install package
+pip uninstall package_name   # Remove package
+pip list                     # List installed packages
+pip show package_name        # Package details
+pip search package_name      # Search (deprecated in new pip)
+
+
+
+VIRTUAL ENVIRONMENT:
+----------------------
+We have Virtual Environment in python to isolate the environments for python in same VM.
+
+#pip install virtualenv : It will install virtual environment.
+#python -m venv DEV : This will create the directory "DEV" in python home.
+# source DEV/bin/activate : This will activate DEV environment.
+# deactivate : To come out 
+
+
+
+COMMAND LINE ARGUMENTS:
+--------------------------
+Command-line arguments are values you pass to a program when you run it from the terminal/command prompt, instead of typing input during execution.
+Python reads command-line arguments using the "sys" module.
+
+EXAMPLE:
+---------
+
+import sys
+
+def add(num1, num2):
+    add = num1 + num2
+    return add
+def sub(num1, num2):
+    sub = num1 - num2
+    return sub
+def mul(num1, num2):
+    mul = num1 * num2
+    return mul
+
+num1 = float(sys.argv[1])  # First value which we pass in command
+operation = sys.argv[2] # Second value which we pass in command
+num2 = float(sys.argv[3]) # Third value which we pass in command
+
+if operation == "add":
+    output = add(num1, num2)
+    print(output)
+	
+RESULT: python cmdLA.py 10 add 2
+-----------------------------------
+12.0
+
+
+ENVIRONMENT VARIABLES:
+------------------------
+In python we can use OS environment variables to store and call sensitive data like password,token,keys and what evere we feel sensitive.
+This can be use by importing "os" module in .py file.
+
+We need set environment variable in our os first then call them in py file.
+
+root@fgegovdbsrv:~/python# export password="pythonsandeep"
+root@fgegovdbsrv:~/python# env | grep password
+password=pythonsandeep
+
+
+EXAMPLE: environmentvar.py
+---------------------------
+import os
+print(os.getenv("password"))
+
+RESULT:python environmentVAR.py
+--------------------------------
+pythonsandeep
+
+
